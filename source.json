@@ -1,17 +1,17 @@
 {
-    "name":"HARE_Studio Listing",
+    "name":"HARE_Studio's VRChat packages",
     "id":"studio.hare.vpm",
     "url":"https://hare-14.github.io/vpm-repos/index.json",
     "author":{
         "name":"HARE",
         "url":"https://github.com/HARE-14"
     },
-    "description":"Listing of HARE_Studio's VRChat packages",
+    "description":"HARE_Studio's VRChat packages",
     "infoLink":{
         "url":"https://github.com/HARE-14/vpm-repos",
         "text":"View on GitHub"
     },
-    "bannerUrl":"banner.png",
+    "bannerUrl":"banner.jpg",
     "githubRepos":[
         "HARE-14/Hierarchy-Path-Tools"
     ],
